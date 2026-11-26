@@ -1,0 +1,7 @@
+.env
+data/*.xlsx
+data/*.log
+data/*.tmp
+__pycache__/
+*.py[cod]
+.pytest_cache/

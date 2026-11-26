@@ -1,0 +1,35 @@
+{
+  "_comment": "ДЕМО-СПРАВОЧНИК. Замените имена и специализации на реальных мастеров салона перед запуском. Бот не придумывает мастеров: он берёт их только отсюда.",
+  "masters": [
+    {
+      "id": "m1",
+      "name": "Марина",
+      "specialties": ["nail"],
+      "active": true
+    },
+    {
+      "id": "m2",
+      "name": "Алина",
+      "specialties": ["nail", "brow_lash"],
+      "active": true
+    },
+    {
+      "id": "m3",
+      "name": "Елена",
+      "specialties": ["hair", "color"],
+      "active": true
+    },
+    {
+      "id": "m4",
+      "name": "Дмитрий",
+      "specialties": ["hair"],
+      "active": true
+    },
+    {
+      "id": "m5",
+      "name": "Ольга",
+      "specialties": ["skin", "brow_lash"],
+      "active": true
+    }
+  ]
+}
